@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Полный набор</title>
+  <meta name="description"
+        content="Подсчёт продуктовых наборов на сборе еды: стол волонтёра, табло для покупателей, что докупить, фасовка, итог смены.">
+  <meta name="theme-color" content="#16181b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Полный набор">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Полный набор</h1>
+    <div id="summary" aria-live="polite"></div>
+  </header>
+  <div id="notice"></div>
+  <main id="view"></main>
+  <nav id="tabs" aria-label="Разделы">
+    <a href="#table">Стол</a>
+    <a href="#set">Набор</a>
+    <a href="#board">Табло</a>
+    <a href="#buy">Докупить</a>
+    <a href="#pack">Фасовка</a>
+    <a href="#report">Отчёт</a>
+  </nav>
+  <noscript>Для работы приложения нужен JavaScript.</noscript>
+  <script src="logic.js"></script>
+  <script src="pdf.js"></script>
+  <script src="report.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
